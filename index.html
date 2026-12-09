@@ -5,58 +5,61 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <title>Oloruntobi Olutola · AI Engineer</title>
-    <meta name="description" content="Oloruntobi Paul Olutola: AI Engineer (LLMs, AI agents, RAG, information retrieval) and M2 DKAI student at Université Paris-Saclay. Looking for an M2 AI Engineering internship from March to August 2027.">
+    <meta name="description" content="Oloruntobi Paul Olutola: AI Engineer (LLMs, AI agents, RAG, information retrieval) and M2 DKAI student at Université Paris-Saclay. Open to full-time AI/ML Engineer, AI Researcher and Data Scientist roles from September 2027.">
     <meta property="og:title" content="Oloruntobi Olutola · AI Engineer">
-    <meta property="og:description" content="AI Engineer building LLM applications, AI agents, RAG and retrieval systems. Looking for an M2 internship, March–August 2027.">
+    <meta property="og:description" content="AI Engineer building LLM applications, AI agents, RAG and retrieval systems. Open to full-time AI/ML roles from September 2027.">
     <meta property="og:url" content="https://oloruntobiolutola.github.io/">
     <meta property="og:image" content="https://oloruntobiolutola.github.io/profile.jpg">
     <meta name="twitter:card" content="summary">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg: #f7f8fb;
+            --bg: #fbfaf7;
             --surface: #ffffff;
-            --surface-2: #f0f2f7;
-            --text: #141824;
-            --muted: #5b6275;
-            --border: #e2e5ee;
-            --accent: #4338ca;
-            --accent-2: #0e7490;
-            --accent-soft: rgba(67, 56, 202, 0.08);
-            --hero-bg: linear-gradient(180deg, #eef0fb 0%, #f7f8fb 100%);
-            --ok: #059669;
-            --shadow: 0 1px 2px rgba(20, 24, 36, 0.04), 0 8px 24px rgba(20, 24, 36, 0.06);
+            --surface-2: #f3f1ec;
+            --text: #1b1d1f;
+            --muted: #5b6066;
+            --border: #e4e0d7;
+            --accent: #0b6e69;
+            --accent-2: #b45309;
+            --accent-soft: rgba(11, 110, 105, 0.08);
+            --on-accent: #ffffff;
+            --hero-bg: radial-gradient(circle at 1px 1px, rgba(27, 29, 31, 0.10) 1px, transparent 0) 0 0 / 22px 22px, #fbfaf7;
+            --ok: #047857;
+            --shadow: 0 1px 2px rgba(27, 29, 31, 0.04), 0 8px 24px rgba(27, 29, 31, 0.06);
         }
         @media (prefers-color-scheme: dark) {
             :root:not([data-theme="light"]) {
-                --bg: #0b0e17;
-                --surface: #121726;
-                --surface-2: #1a2033;
-                --text: #e8ebf4;
-                --muted: #9aa3b8;
-                --border: #252c42;
-                --accent: #818cf8;
-                --accent-2: #22d3ee;
-                --accent-soft: rgba(129, 140, 248, 0.12);
+                --bg: #0f1213;
+                --surface: #161a1c;
+                --surface-2: #1d2225;
+                --text: #e9ebe8;
+                --muted: #9ba3a6;
+                --border: #2a3134;
+                --accent: #4fd1c5;
+                --accent-2: #f59e0b;
+                --accent-soft: rgba(79, 209, 197, 0.12);
+                --on-accent: #0f1213;
+                --hero-bg: radial-gradient(circle at 1px 1px, rgba(233, 235, 232, 0.08) 1px, transparent 0) 0 0 / 22px 22px, #0f1213;
                 --ok: #34d399;
-            --hero-bg: linear-gradient(180deg, #121833 0%, #0b0e17 100%);
                 --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.3);
             }
         }
         :root[data-theme="dark"] {
-            --bg: #0b0e17;
-            --surface: #121726;
-            --surface-2: #1a2033;
-            --text: #e8ebf4;
-            --muted: #9aa3b8;
-            --border: #252c42;
-            --accent: #818cf8;
-            --accent-2: #22d3ee;
-            --accent-soft: rgba(129, 140, 248, 0.12);
+            --bg: #0f1213;
+            --surface: #161a1c;
+            --surface-2: #1d2225;
+            --text: #e9ebe8;
+            --muted: #9ba3a6;
+            --border: #2a3134;
+            --accent: #4fd1c5;
+            --accent-2: #f59e0b;
+            --accent-soft: rgba(79, 209, 197, 0.12);
+            --on-accent: #0f1213;
+            --hero-bg: radial-gradient(circle at 1px 1px, rgba(233, 235, 232, 0.08) 1px, transparent 0) 0 0 / 22px 22px, #0f1213;
             --ok: #34d399;
-            --hero-bg: linear-gradient(180deg, #121833 0%, #0b0e17 100%);
             --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.3);
         }
 
@@ -76,6 +79,10 @@
         a:hover { text-decoration: underline; }
 
         .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+        h1, h2, .mp-title, .pub h3, .project h3, .seeking h3 {
+            font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+            font-weight: 600;
+        }
 
         .container {
             max-width: 1040px;
@@ -161,8 +168,7 @@
         h1 {
             font-size: clamp(2.2em, 5vw, 3.4em);
             line-height: 1.1;
-            letter-spacing: -0.03em;
-            font-weight: 800;
+            letter-spacing: -0.02em;
             margin-bottom: 14px;
         }
         .role {
@@ -198,7 +204,7 @@
             transition: transform 0.15s ease, box-shadow 0.15s ease;
         }
         .btn:hover { text-decoration: none; transform: translateY(-1px); box-shadow: var(--shadow); }
-        .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+        .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
         .links {
             display: flex;
             flex-wrap: wrap;
@@ -431,6 +437,80 @@
         .project-foot .chips { margin-top: 0; }
         .project-foot a { font-size: 0.9em; font-weight: 600; white-space: nowrap; }
 
+        /* Figures */
+        .fig {
+            background: var(--surface-2);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px 18px 14px;
+            margin: 4px 0 16px;
+        }
+        .fig-title {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.72em;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--muted);
+            margin-bottom: 12px;
+        }
+        .fig figcaption { font-size: 0.8em; color: var(--muted); margin-top: 10px; line-height: 1.5; }
+        .bars { display: grid; gap: 9px; }
+        .bar-group + .bar-group { margin-top: 12px; }
+        .bar-group-label { font-size: 0.8em; font-weight: 600; margin-bottom: 6px; }
+        .bar {
+            display: grid;
+            grid-template-columns: minmax(96px, 38%) 1fr 3.4em;
+            gap: 10px;
+            align-items: center;
+            font-size: 0.84em;
+        }
+        .bar-label { color: var(--muted); line-height: 1.3; }
+        .bar-track { display: block; height: 12px; background: var(--border); border-radius: 6px; overflow: hidden; }
+        .bar-fill { display: block; height: 100%; width: var(--v); background: var(--accent); border-radius: 6px; }
+        .bar.base .bar-fill { background: color-mix(in srgb, var(--muted) 55%, transparent); }
+        .bar.warn .bar-fill { background: var(--accent-2); }
+        .bar-val { font-family: 'JetBrains Mono', monospace; font-weight: 600; text-align: right; }
+        .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 0.78em; color: var(--muted); margin-bottom: 10px; }
+        .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: var(--accent); }
+        .legend i.base { background: color-mix(in srgb, var(--muted) 55%, transparent); }
+        .flow { display: flex; align-items: stretch; gap: 6px; }
+        .flow .node {
+            flex: 1 1 0;
+            min-width: 0;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 10px 12px;
+            font-size: 0.8em;
+            line-height: 1.4;
+            text-align: center;
+        }
+        .flow .node b { display: block; font-size: 1.05em; margin-bottom: 2px; }
+        .flow .node span { color: var(--muted); }
+        .flow .node.key { border-color: color-mix(in srgb, var(--accent) 55%, var(--border)); background: var(--accent-soft); }
+        .flow .arrow { align-self: center; color: var(--accent); font-weight: 700; flex: none; }
+        .flow .arrow::before { content: "→"; }
+
+        /* Show more */
+        details.more { margin: 4px 0 16px; }
+        details.more > summary {
+            cursor: pointer;
+            list-style: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            font-size: 0.9em;
+            color: var(--accent);
+            padding: 7px 14px;
+            border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--border));
+            border-radius: 8px;
+        }
+        details.more > summary::-webkit-details-marker { display: none; }
+        details.more > summary::before { content: "+"; font-family: 'JetBrains Mono', monospace; }
+        details.more[open] > summary::before { content: "−"; }
+        details.more[open] > summary { margin-bottom: 14px; }
+
         /* Timeline */
         .timeline { position: relative; padding-left: 26px; }
         .timeline::before {
@@ -556,6 +636,10 @@
             .workstreams { grid-template-columns: 1fr; }
             .mp-metrics { grid-template-columns: repeat(2, 1fr); }
             .main-project { padding: 22px; }
+            .flow { flex-direction: column; }
+            .flow .arrow { align-self: center; }
+            .flow .arrow::before { content: "↓"; }
+            .bar { grid-template-columns: minmax(80px, 40%) 1fr 3.2em; }
             .hero { padding: 56px 0 40px; }
         }
         @media (max-width: 420px) {
@@ -572,7 +656,7 @@
         <div class="container">
             <a href="#top" class="brand">Oloruntobi<span>.</span></a>
             <div class="nav-links">
-                <a href="#internship">Internship</a>
+                <a href="#open-to-work">Open to work</a>
                 <a href="#research">Research</a>
                 <a href="#projects">Projects</a>
                 <a href="#experience">Experience</a>
@@ -590,20 +674,17 @@
             <div class="hero-text">
             <div class="status">
                 <span class="dot"></span>
-                Looking for an M2 AI Engineering internship · March – August 2027
+                Open to full-time AI/ML Engineer, AI Researcher &amp; Data Scientist roles · from September 2027
             </div>
             <h1>Oloruntobi Paul Olutola</h1>
             <p class="role">AI Engineer · LLMs, AI Agents &amp; Information Retrieval</p>
             <p class="lede">
                 I build <strong>AI systems end to end</strong>: LLM applications, AI agents, RAG pipelines and the
-                retrieval and embedding models behind them. I'm an AI Engineer at
-                <strong>Questel</strong> and an M2 student in Data, Knowledge &amp; Hybrid AI (DKAI) at
-                <strong>Université Paris-Saclay</strong>. I train and evaluate scientific text-embedding models on multi-GPU
-                clusters, build large research datasets, and bring more than 3 years of production software engineering to
-                getting AI into real products.
+                retrieval models behind them. I'm an AI Engineer at <strong>Questel</strong> and an M2 student in
+                Data, Knowledge &amp; Hybrid AI at <strong>Université Paris-Saclay</strong>.
             </p>
             <div class="cta">
-                <a class="btn primary" href="mailto:oloruntobiolutola@gmail.com?subject=M2%20Internship%20(March%E2%80%93August%202027)">✉ Get in touch</a>
+                <a class="btn primary" href="mailto:oloruntobiolutola@gmail.com?subject=Full-time%20AI%2FML%20role%20(from%20September%202027)">✉ Get in touch</a>
                 <a class="btn" href="Oloruntobi_Olutola_CV.pdf" target="_blank" rel="noopener">↓ Download CV</a>
                 <a class="btn" href="#research">Read my research</a>
             </div>
@@ -622,16 +703,16 @@
     <div class="container">
         <div class="stats" aria-label="Highlights">
             <div class="stat">
-                <div class="stat-number">15.84<small>/20</small></div>
-                <div class="stat-label">M1 average, Paris-Saclay</div>
-            </div>
-            <div class="stat">
-                <div class="stat-number">4.59<small>/5</small></div>
-                <div class="stat-label">B.Eng, First-Class Honours</div>
-            </div>
-            <div class="stat">
                 <div class="stat-number">2</div>
                 <div class="stat-label">peer-reviewed papers (CORIA-TALN &amp; CAp 2026)</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">3.08B</div>
+                <div class="stat-label">citation edges in the graph I built at Questel</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">+12.5</div>
+                <div class="stat-label">NDCG@10 over SPECTER2 with our paper embeddings</div>
             </div>
             <div class="stat">
                 <div class="stat-number">3+ yrs</div>
@@ -641,73 +722,32 @@
     </div>
 
     <main class="container">
-        <section id="internship" style="border-top: none;">
-            <p class="eyebrow">// Open to opportunities</p>
-            <h2>M2 end-of-studies internship</h2>
+        <section id="open-to-work" style="border-top: none;">
+            <p class="eyebrow">// Open to work</p>
+            <h2>Full-time roles from September 2027</h2>
             <div class="seeking">
                 <div>
-                    <h3>AI Engineering, AI Agents, NLP or applied ML research</h3>
+                    <h3>AI/ML Engineer, AI Researcher or Data Scientist</h3>
                     <p>
-                        I'm looking for a 6-month end-of-studies internship (stage de fin d'études) to finish my M2 DKAI at Université Paris-Saclay.
-                        I want to work on problems where modelling and engineering meet: AI agents and tool-using LLM workflows,
-                        LLM applications and evaluation, retrieval-augmented generation, semantic search, representation learning,
-                        or trustworthy AI.
-                    </p>
-                    <p>
-                        I can take an AI system from dataset construction and model training on HPC to an evaluated,
-                        production-grade service,
-                        and I'm comfortable in both research labs and industry teams.
+                        I finish my M2 in Data, Knowledge &amp; Hybrid AI at Université Paris-Saclay in August 2027, after an
+                        end-of-studies internship at Questel (March – August 2027). From September 2027 I'm looking for a full-time role
+                        building and evaluating ML systems: LLM applications and agents, RAG and search, representation learning,
+                        or data science on large datasets.
                     </p>
                     <div class="cta" style="margin-bottom: 0;">
-                        <a class="btn primary" href="mailto:oloruntobiolutola@gmail.com?subject=M2%20Internship%20(March%E2%80%93August%202027)">Contact me</a>
+                        <a class="btn primary" href="mailto:oloruntobiolutola@gmail.com?subject=Full-time%20AI%2FML%20role%20(from%20September%202027)">Contact me</a>
                         <a class="btn" href="Oloruntobi_Olutola_CV.pdf" target="_blank" rel="noopener">View CV</a>
                     </div>
                 </div>
                 <ul class="facts">
-                    <li><span>Dates</span><span>March – August 2027</span></li>
-                    <li><span>Duration</span><span>6 months</span></li>
-                    <li><span>Programme</span><span>M2 DKAI, Paris-Saclay</span></li>
-                    <li><span>M1 result</span><span>15.84 / 20</span></li>
-                    <li><span>Location</span><span>Île-de-France / Europe</span></li>
-                    <li><span>Areas</span><span>AI agents · LLMs · RAG · IR</span></li>
+                    <li><span>Roles</span><span>AI/ML Engineer · AI Researcher · Data Scientist</span></li>
+                    <li><span>Contract</span><span>Full-time</span></li>
+                    <li><span>Available from</span><span>September 2027</span></li>
+                    <li><span>Degree</span><span>M2 DKAI, Paris-Saclay (Aug 2027)</span></li>
+                    <li><span>Location</span><span>Île-de-France / Europe · remote</span></li>
+                    <li><span>Areas</span><span>LLMs · Agents · RAG · IR · ML</span></li>
+                    <li><span>Languages</span><span>English (fluent) · French (beginner)</span></li>
                 </ul>
-            </div>
-        </section>
-
-        <section id="focus">
-            <p class="eyebrow">// What I work on</p>
-            <h2>Focus areas</h2>
-            <div class="grid">
-                <div class="card">
-                    <div class="icon">🤖</div>
-                    <h3>AI Agents</h3>
-                    <p>LLM agents that plan, call tools and APIs, and retrieve context to complete multi-step tasks, with evaluation built in.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🛠️</div>
-                    <h3>AI Engineering</h3>
-                    <p>Taking models to production: data pipelines, serving behind APIs, containerisation, evaluation and monitoring.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🧠</div>
-                    <h3>LLMs &amp; RAG</h3>
-                    <p>Retrieval-augmented generation, prompt engineering, LLM evaluation and knowledge distillation.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">🔎</div>
-                    <h3>Information Retrieval &amp; Embeddings</h3>
-                    <p>Scientific text embeddings, dense retrieval, semantic search and retrieval benchmarks.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">📄</div>
-                    <h3>Scientific Document Understanding</h3>
-                    <p>Using full-text scientific literature and citation graphs to learn better representations of papers.</p>
-                </div>
-                <div class="card">
-                    <div class="icon">⚖️</div>
-                    <h3>Trustworthy &amp; Ethical AI</h3>
-                    <p>Careful evaluation, reproducibility, and AI systems people can rely on.</p>
-                </div>
             </div>
         </section>
 
@@ -719,12 +759,29 @@
                 <h3>Beyond Abstracts: Learning Scientific Paper Embeddings from Full-Text Windows</h3>
                 <div class="pub-authors">Younes Djemmal, <b>Oloruntobi Olutola</b>, Kim Gerdes · Questel / LISN, Université Paris-Saclay</div>
                 <p>
-                    Embedding models for scientific papers are usually trained on titles and abstracts only. We trained encoders
-                    (SciBERT, ModernBERT) contrastively on citation pairs, using random windows of the papers' full text,
-                    and built the held-out citation-retrieval benchmark used to evaluate them. Every trained variant beats SPECTER2
-                    by <strong>+10 to +12.5 NDCG@10</strong> on title-and-abstract retrieval, and the full-text models lead clearly when queries come from the body text.
-                    I designed the benchmark and the evaluation pipeline, and found and fixed the evaluation artefacts that had been inflating scores.
+                    Embedding models for scientific papers usually see only the title and abstract. We trained SciBERT and ModernBERT
+                    on citation pairs, using windows of the full text. I built the held-out citation-retrieval benchmark and the
+                    evaluation pipeline, and fixed the evaluation artefacts that had been inflating scores.
                 </p>
+                <figure class="fig" role="img" aria-label="NDCG@10: title and abstract queries 0.544 versus 0.419 for SPECTER2; body-to-body queries 0.457 versus 0.192.">
+                    <div class="fig-title">Citation retrieval · NDCG@10 (higher is better)</div>
+                    <div class="legend"><span><i></i>Citation-trained (ours)</span><span><i class="base"></i>SPECTER2 baseline</span></div>
+                    <div class="bar-group">
+                        <div class="bar-group-label">Title + abstract queries</div>
+                        <div class="bars">
+                        <div class="bar"><span class="bar-label">Ours</span><span class="bar-track"><span class="bar-fill" style="--v: 90.7%"></span></span><span class="bar-val">0.544</span></div>
+                        <div class="bar base"><span class="bar-label">SPECTER2</span><span class="bar-track"><span class="bar-fill" style="--v: 69.8%"></span></span><span class="bar-val">0.419</span></div>
+                        </div>
+                    </div>
+                    <div class="bar-group">
+                        <div class="bar-group-label">Body-text queries</div>
+                        <div class="bars">
+                        <div class="bar"><span class="bar-label">Ours</span><span class="bar-track"><span class="bar-fill" style="--v: 76.2%"></span></span><span class="bar-val">0.457</span></div>
+                        <div class="bar base"><span class="bar-label">SPECTER2</span><span class="bar-track"><span class="bar-fill" style="--v: 32.0%"></span></span><span class="bar-val">0.192</span></div>
+                        </div>
+                    </div>
+                    <figcaption>Two of the three retrieval settings in the paper. Our models lead in all three.</figcaption>
+                </figure>
                 <a href="https://www.lisn.upsaclay.fr/publications/beyond-abstracts-learning-scientific-paper-embeddings-from-full-text-windows/" target="_blank" rel="noopener">Publication page ↗</a>
                 <span style="color: var(--muted);"> · </span>
                 <a href="https://scholar.google.com/citations?hl=en&amp;user=Of2KijEAAAAJ" target="_blank" rel="noopener">Google Scholar profile ↗</a>
@@ -737,14 +794,19 @@
                     S. Chevallier, T. Flutre, L. Sun-Hosoya, F. P. Landes · Université Paris-Saclay, LISN, INRIA, INRAE, DATAIA
                 </div>
                 <p>
-                    Sowing several wheat varieties in one field supports agroecology, but at harvest nobody knows how much each variety
-                    contributed. We released a public dataset of <strong>26,882 RGB images</strong> of single grains (8 varieties,
-                    2 growing seasons) and compared fine-tuned vision models (ResNet, EfficientNetV2, ViT, Swin, among others).
-                    They reach <strong>up to 94% accuracy</strong> and estimate each variety's share of the harvest to within
-                    5 percentage points. RGB images alone are enough, and about 1,600 samples per class suffice. A model
-                    trained on one year drops to about 35% accuracy on the next, so the domain shift between years is severe.
-                    Fine-tuning the whole network (94%) clearly beats retraining only the head (89%).
+                    We released a public dataset of <strong>26,882 images</strong> of single wheat grains (8 varieties, 2 growing seasons)
+                    and compared fine-tuned vision models (ResNet, EfficientNetV2, ViT, Swin and others). They estimate each variety's
+                    share of a harvest to within 5 percentage points, from RGB images alone.
                 </p>
+                <figure class="fig" role="img" aria-label="Accuracy: full fine-tuning 94 percent, retraining only the head 89 percent, model trained on a different year about 35 percent.">
+                    <div class="fig-title">Variety classification accuracy</div>
+                    <div class="bars">
+                        <div class="bar"><span class="bar-label">Full fine-tuning</span><span class="bar-track"><span class="bar-fill" style="--v: 94.0%"></span></span><span class="bar-val">94%</span></div>
+                        <div class="bar base"><span class="bar-label">Head only</span><span class="bar-track"><span class="bar-fill" style="--v: 89.0%"></span></span><span class="bar-val">89%</span></div>
+                        <div class="bar warn"><span class="bar-label">Trained on another year</span><span class="bar-track"><span class="bar-fill" style="--v: 35.0%"></span></span><span class="bar-val">~35%</span></div>
+                    </div>
+                    <figcaption>Fine-tuning the whole network works best, but accuracy collapses when the test year differs from the training year.</figcaption>
+                </figure>
             </div>
         </section>
 
@@ -757,10 +819,9 @@
                 <h3 class="mp-title">Scientific Literature for Patent Search: Citation Graph, Citation Embeddings &amp; Statement Extraction</h3>
                 <div class="mp-meta">Qatent AI Lab (Questel group) · May – Aug 2026 · Supervised by Kim Gerdes</div>
                 <p class="mp-lede">
-                    Patent prior-art search has a blind spot: much of the relevant evidence is in scientific papers, not other patents.
-                    The lab's goal is one retrieval and RAG system that reasons over patents and science together. I built the
-                    data and model foundations for it: a citation graph covering the whole scientific record, citation-trained
-                    paper embeddings, and LLM pipelines that pull <em>citation</em> and <em>contribution</em> statements out of papers.
+                    Much of the evidence for patent prior-art search sits in scientific papers, not other patents. I built the data and
+                    model foundations for searching both together: a citation graph of the scientific record, citation-trained paper
+                    embeddings, and LLM pipelines that extract <em>citation</em> and <em>contribution</em> statements from papers.
                 </p>
 
                 <div class="mp-metrics">
@@ -770,6 +831,20 @@
                     <div class="mp-metric"><b>33K</b><span>atomic statements from 100 papers</span></div>
                 </div>
 
+                <figure class="fig" aria-label="How the pieces fit">
+                    <div class="fig-title">How the pieces fit</div>
+                    <div class="flow">
+                        <div class="node"><b>3 sources</b><span>Semantic Scholar · S2ORC · OpenAlex</span></div>
+                        <span class="arrow" aria-hidden="true"></span>
+                        <div class="node"><b>ID crosswalk + dedup</b><span>DOI, arXiv, PMID → one stable ID (DuckDB, Parquet)</span></div>
+                        <span class="arrow" aria-hidden="true"></span>
+                        <div class="node key"><b>Citation graph</b><span>528M papers · 3.08B citation edges</span></div>
+                        <span class="arrow" aria-hidden="true"></span>
+                        <div class="node"><b>Models on top</b><span>Paper embeddings · LLM statement extraction</span></div>
+                    </div>
+                </figure>
+                <details class="more">
+                    <summary>See the four workstreams in detail</summary>
                 <div class="workstreams">
                     <div class="ws">
                         <h4><span class="n">01</span> The citation graph and data foundation</h4>
@@ -818,6 +893,7 @@
                         <div class="finding"><strong>Finding:</strong> 100 papers produced 33,030 statements with none left unlabelled, and 90.4% of citation markers were verified in the source. Batching cut model calls 15-fold, turning an unfinishable job into a 15-hour run.</div>
                     </div>
                 </div>
+                </details>
 
                 <div class="mp-foot">
                     <div class="chips">
@@ -835,16 +911,33 @@
                     <div class="project-kicker">AI agents · Full-stack AI product</div>
                     <h3>AI Career Operating System</h3>
                     <p>
-                        A career assistant built from AI agents. It parses your CV into a structured profile, pulls real job postings,
-                        ranks them by semantic fit, and then rewrites your CV and drafts a cover letter for each role you pick.
+                        A career assistant built from AI agents. It turns your CV into a profile, finds real job postings that fit,
+                        and then tailors your CV and a cover letter for each role you pick.
                     </p>
+                    <figure class="fig" aria-label="Agent workflow">
+                        <div class="fig-title">Agent workflow</div>
+                        <div class="flow">
+                            <div class="node"><b>Profile agent</b><span>Parses your CV into a structured profile</span></div>
+                            <span class="arrow" aria-hidden="true"></span>
+                            <div class="node"><b>Job sources</b><span>Greenhouse · Lever · Ashby plug-ins</span></div>
+                            <span class="arrow" aria-hidden="true"></span>
+                            <div class="node key"><b>Matching agent</b><span>Semantic ranking in Qdrant</span></div>
+                            <span class="arrow" aria-hidden="true"></span>
+                            <div class="node"><b>CV + ATS agent</b><span>Rewrites the CV for the role</span></div>
+                            <span class="arrow" aria-hidden="true"></span>
+                            <div class="node"><b>Cover-letter agent</b><span>Drafts a letter per role</span></div>
+                        </div>
+                    </figure>
+                    <details class="more">
+                        <summary>How it's built</summary>
                     <ul>
                         <li>A <strong>workflow engine runs specialised agents</strong>: profile analysis, semantic matching, CV optimisation and ATS analysis, and cover-letter generation.</li>
                         <li><strong>Semantic job matching</strong> with embeddings in Qdrant. Filters on date and seniority run inside the vector search, and domain scoring rules re-rank the results.</li>
                         <li><strong>Swappable providers</strong>: the LLM can be Anthropic, OpenAI or OpenRouter and the embeddings OpenAI or local FastEmbed/BGE, each chosen with one setting.</li>
-                        <li>Hexagonal (ports and adapters) architecture with a dependency-free domain layer. Job sources are added as plug-ins (Greenhouse, Lever, Ashby).</li>
+                        <li>Hexagonal (ports and adapters) architecture with a dependency-free domain layer. Job sources are added as plug-ins.</li>
                         <li><strong>Responsible by design</strong>: no scraping that breaks a site's terms, and no made-up facts. Visa, salary and similar features stay off until a licensed data source is connected.</li>
                     </ul>
+                    </details>
                     <div class="project-foot">
                         <div class="chips">
                             <span class="chip">LLM agents</span><span class="chip">FastAPI</span><span class="chip">Next.js</span><span class="chip">Qdrant</span>
@@ -858,12 +951,18 @@
                     <div class="project-kicker">Information retrieval · Challenge</div>
                     <h3>Hybrid Citation Recommendation</h3>
                     <p>
-                        Given a paper, find the papers it should cite in a 20,000-document corpus. I built a hybrid retrieval
-                        pipeline that combines sparse models (BM25L, TF-IDF) with dense ones (BGE-large, SPECTER2, MiniLM)
-                        through nested reciprocal rank fusion. On top of that, it routes each query to the models that work
-                        best for its research field, drops models that are weak in that field, and expands queries with pseudo-relevance feedback.
+                        Given a paper, find the papers it should cite in a 20,000-document corpus. I fused sparse models (BM25L, TF-IDF)
+                        and dense ones (BGE-large, SPECTER2, MiniLM) with reciprocal rank fusion, routed each query to the models that work
+                        best for its field, and expanded queries with pseudo-relevance feedback.
                     </p>
-                    <div class="result"><strong>NDCG@10: 0.52 → 0.76</strong> on validation · 0.73 on the held-out Codabench leaderboard</div>
+                    <figure class="fig" role="img" aria-label="NDCG@10: starting pipeline 0.52, final hybrid 0.76 on validation, 0.73 on the held-out leaderboard.">
+                        <div class="fig-title">NDCG@10 (higher is better)</div>
+                        <div class="bars">
+                        <div class="bar base"><span class="bar-label">Starting pipeline (validation)</span><span class="bar-track"><span class="bar-fill" style="--v: 52.0%"></span></span><span class="bar-val">0.52</span></div>
+                        <div class="bar"><span class="bar-label">Final hybrid (validation)</span><span class="bar-track"><span class="bar-fill" style="--v: 76.0%"></span></span><span class="bar-val">0.76</span></div>
+                        <div class="bar"><span class="bar-label">Final hybrid (held-out leaderboard)</span><span class="bar-track"><span class="bar-fill" style="--v: 73.0%"></span></span><span class="bar-val">0.73</span></div>
+                        </div>
+                    </figure>
                     <div class="project-foot">
                         <div class="chips">
                             <span class="chip">BM25</span><span class="chip">Dense retrieval</span><span class="chip">RRF</span><span class="chip">PRF</span><span class="chip">Sentence Transformers</span>
@@ -876,10 +975,19 @@
                     <div class="project-kicker">Trustworthy AI · Research paper (team of 4)</div>
                     <h3>Political Bias and Temporal Dynamics in LLMs</h3>
                     <p>
-                        Most studies measure political bias in LLMs once, as if models never change. We tracked it across
-                        model generations within the same families (e.g. LLaMA, GPT), combining measures of what models say
-                        with the sentiment they express. The goal was to see how changes to safety data and alignment shift political stance over time.
+                        Most studies measure political bias in an LLM once, as if models never change. We tracked it across generations of
+                        the same model families (e.g. LLaMA, GPT) to see how alignment changes shift political stance over time.
                     </p>
+                    <figure class="fig" aria-label="Study design">
+                        <div class="fig-title">Study design</div>
+                        <div class="flow">
+                            <div class="node"><b>Model families</b><span>e.g. LLaMA, GPT</span></div>
+                            <span class="arrow" aria-hidden="true"></span>
+                            <div class="node"><b>Each generation</b><span>oldest → newest</span></div>
+                            <span class="arrow" aria-hidden="true"></span>
+                            <div class="node key"><b>Two measures</b><span>Stance of answers + sentiment</span></div>
+                        </div>
+                    </figure>
                     <div class="result"><strong>ACL-format paper</strong> · bias measured across model generations, not a single snapshot</div>
                     <div class="project-foot">
                         <div class="chips">
@@ -893,11 +1001,17 @@
                     <div class="project-kicker">Deep learning · Reproduction study (team of 3)</div>
                     <h3>End-to-End Memory Networks, Re-implemented</h3>
                     <p>
-                        We re-implemented MemN2N (Sukhbaatar et al., NeurIPS 2015) from scratch in PyTorch and ran it on all 20 bAbI
-                        reasoning tasks, alongside an LSTM baseline. We then added semi-supervised attention to test whether the model
-                        fails on hard tasks because it attends to the wrong sentences.
+                        We re-implemented MemN2N (Sukhbaatar et al., NeurIPS 2015) from scratch in PyTorch on all 20 bAbI reasoning tasks,
+                        then added semi-supervised attention to test why it fails on the hard tasks.
                     </p>
-                    <div class="result"><strong>10.8% mean error</strong> (paper: 6.6%) · attention supervision nearly solves Task 16 but does nothing for Task 19, so those tasks fail for different reasons</div>
+                    <figure class="fig" role="img" aria-label="Mean error across the 20 bAbI tasks: original paper 6.6 percent, our re-implementation 10.8 percent.">
+                        <div class="fig-title">Mean error on 20 bAbI tasks (lower is better)</div>
+                        <div class="bars">
+                        <div class="bar base"><span class="bar-label">Original paper</span><span class="bar-track"><span class="bar-fill" style="--v: 55.0%"></span></span><span class="bar-val">6.6%</span></div>
+                        <div class="bar"><span class="bar-label">Our re-implementation</span><span class="bar-track"><span class="bar-fill" style="--v: 90.0%"></span></span><span class="bar-val">10.8%</span></div>
+                        </div>
+                    </figure>
+                    <div class="result">Attention supervision nearly solves Task 16 but does nothing for Task 19, so those tasks fail for different reasons</div>
                     <div class="project-foot">
                         <div class="chips">
                             <span class="chip">PyTorch</span><span class="chip">Attention</span><span class="chip">Question answering</span>
@@ -910,11 +1024,20 @@
                     <div class="project-kicker">NLP · Summarisation (team of 3)</div>
                     <h3>Summarising Media Transcripts (MediaSum)</h3>
                     <p>
-                        Automatic summaries of long interview and debate transcripts with many speakers (443K examples). We compared
-                        extractive methods (LexRank, TextRank) with abstractive transformers (BART, PEGASUS), and analysed transcript
-                        length, speaker structure and noise to design the preprocessing.
+                        Automatic summaries of long interview and debate transcripts with many speakers. We compared classic extractive
+                        methods with abstractive transformers, and shaped the preprocessing around transcript length, speakers and noise.
                     </p>
-                    <div class="result"><strong>Evaluated with ROUGE &amp; BERTScore</strong>, with statistical significance tests</div>
+                    <figure class="fig" aria-label="Pipeline">
+                        <div class="fig-title">Pipeline</div>
+                        <div class="flow">
+                            <div class="node"><b>443K transcripts</b><span>Cleaned for length, speakers, noise</span></div>
+                            <span class="arrow" aria-hidden="true"></span>
+                            <div class="node key"><b>Two model types</b><span>Extractive (LexRank, TextRank) vs abstractive (BART, PEGASUS)</span></div>
+                            <span class="arrow" aria-hidden="true"></span>
+                            <div class="node"><b>Evaluation</b><span>ROUGE · BERTScore · significance tests</span></div>
+                        </div>
+                    </figure>
+
                     <div class="project-foot">
                         <div class="chips">
                             <span class="chip">Transformers</span><span class="chip">BART</span><span class="chip">PEGASUS</span><span class="chip">Hugging Face</span>
@@ -934,8 +1057,17 @@
             <div class="timeline">
                 <div class="item">
                     <div class="item-head">
+                        <div class="item-title">AI Engineer (M2 internship) <span class="badge">Upcoming</span></div>
+                        <div class="item-date">Mar 2027 – Aug 2027</div>
+                    </div>
+                    <div class="item-org">Questel · Île-de-France, France</div>
+                    <p style="font-size: 0.95em;">End-of-studies internship completing my M2 DKAI at Université Paris-Saclay.</p>
+                </div>
+
+                <div class="item">
+                    <div class="item-head">
                         <div class="item-title">AI Engineer <span class="badge">Current</span></div>
-                        <div class="item-date">Sept 2026 – present</div>
+                        <div class="item-date">Sept 2026 – Feb 2027</div>
                     </div>
                     <div class="item-org">Questel · Île-de-France, France</div>
                     <p style="font-size: 0.95em;">Building AI and NLP systems for scientific and patent intelligence, following on from my research internship.</p>
@@ -1019,7 +1151,7 @@
                     </div>
                     <div class="item-org">Université Paris-Saclay · Île-de-France, France</div>
                     <ul>
-                        <li><strong>M1 completed: 15.84 / 20.</strong> Now in M2 and looking for the end-of-studies internship (March – August 2027).</li>
+                        <li><strong>M1 completed: 15.84 / 20.</strong> Now in M2, finishing with an end-of-studies internship at Questel (March – August 2027).</li>
                         <li>Advanced training in AI, Machine Learning, Data Science, NLP, Knowledge Representation, and large-scale data management.</li>
                         <li>Combines theoretical foundations with hands-on work building intelligent, data-driven systems.</li>
                     </ul>
@@ -1101,38 +1233,15 @@
             </div>
         </section>
 
-        <section id="more">
-            <p class="eyebrow">// Beyond the code</p>
-            <h2>More about me</h2>
-            <div class="two-col">
-                <div class="card">
-                    <h3>🤝 Team player</h3>
-                    <p>I put collective goals first and work closely with colleagues to get shared results.</p>
-                </div>
-                <div class="card">
-                    <h3>🧩 Problem solver</h3>
-                    <p>I stick with a problem until it's solved, and colleagues often come to me when they're stuck on something technical.</p>
-                </div>
-                <div class="card">
-                    <h3>🌍 Languages</h3>
-                    <p>English: native / fluent · French: beginner, currently learning</p>
-                </div>
-                <div class="card">
-                    <h3>⚽ Interests</h3>
-                    <p>Technology, politics, football</p>
-                </div>
-            </div>
-        </section>
-
         <section class="contact" id="contact">
             <p class="eyebrow">// Let's talk</p>
-            <h2>Hiring an M2 intern for 2027?</h2>
+            <h2>Hiring an AI/ML Engineer, AI Researcher or Data Scientist?</h2>
             <p>
-                If your team builds AI agents, LLM products, retrieval systems or does applied ML research and has a 6-month internship from
-                March to August 2027, I'd love to hear from you.
+                If your team is hiring for a full-time role from September 2027 in AI/ML engineering, applied AI research
+                or data science, I'd love to hear from you.
             </p>
             <div class="cta">
-                <a class="btn primary" href="mailto:oloruntobiolutola@gmail.com?subject=M2%20Internship%20(March%E2%80%93August%202027)">✉ oloruntobiolutola@gmail.com</a>
+                <a class="btn primary" href="mailto:oloruntobiolutola@gmail.com?subject=Full-time%20AI%2FML%20role%20(from%20September%202027)">✉ oloruntobiolutola@gmail.com</a>
                 <a class="btn" href="https://www.linkedin.com/in/oloruntobi-olutola-22654a224" target="_blank" rel="noopener">LinkedIn ↗</a>
                 <a class="btn" href="https://github.com/OloruntobiOlutola" target="_blank" rel="noopener">GitHub ↗</a>
                 <a class="btn" href="https://scholar.google.com/citations?hl=en&amp;user=Of2KijEAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>
